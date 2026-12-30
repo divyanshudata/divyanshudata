@@ -1,80 +1,203 @@
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" />
+
+# Hi, I'm Divyanshu Verma 👋
+
+**Computer Science & Engineering Student · GGV Bilaspur · Lucknow, India**
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&height=36&lines=Android+%26+Software+Developer;Machine+Learning+%26+AI+Enthusiast;Exploring+IoT+%26+Real-World+Systems;Building+Practical+Solutions+Through+Code" alt="Typing SVG: Android & Software Developer, Machine Learning & AI Enthusiast, Exploring IoT & Real-World Systems" />
+</a>
+
+<p>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=divyanshudata.divyanshudata&left_text=Profile%20Views&left_color=%23161b22&right_color=%2335ce8d" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/divyanshudata?label=Followers&style=flat&labelColor=161b22&color=58a6ff" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/Focus-Android%20%7C%20AI%2FML%20%7C%20IoT-a371f7?style=flat&labelColor=161b22" alt="Focus areas" />
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/divyanshu-verma-2a0706322/">LinkedIn</a> ·
+  <a href="https://x.com/DivyanshuV29978">X</a> ·
+  <a href="mailto:vdivyanshu448@gmail.com">Email</a> ·
+  <a href="https://github.com/divyanshudata/Portfolio">Portfolio</a>
+</p>
+
 </div>
 
-<h2 align="left">👋 Welcome to my GitHub — where ideas turn into code.</h2>
+---
+
+## About Me
+
+I'm **Divyanshu Verma**, a Computer Science and Engineering student interested in building practical, reliable software that solves real-world problems. My work spans mobile applications, full-stack web tools, and intelligent simulations—learning across the full development lifecycle from idea and design to implementation and deployment.
+
+- **Core Interests:** Android Development · Software Development · Machine Learning · Artificial Intelligence · IoT
+- **Approach:** Learning by building—turning concepts into working applications, hackathon prototypes, and simulations
+- **Currently Open To:** Collaboration, open-source contributions, and software/Android/AI project opportunities
+
+---
+
+## Technical Skills
+
+**Programming Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+</p>
+
+**Frontend & Data Visualization**
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3&logoColor=white" alt="D3.js" />
+</p>
+
+**Backend & Databases**
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
+</p>
+
+**Data Science & AI**
+
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Machine_Learning-1F6FEB?style=flat-square&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/NLP-0D9488?style=flat-square&logo=spacy&logoColor=white" alt="NLP" />
+  <img src="https://img.shields.io/badge/NLTK-154F5B?style=flat-square&logo=python&logoColor=white" alt="NLTK" />
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xNy41IDJMOC4zIDEwLjYgMy43IDcuMSAyIDhsNC4yIDRMMiAxNmwxLjcuOSA0LjYtMy41IDkuMiA4LjZMMjIgMTkuOFY0LjJMMTcuNSAyem0wIDE1LjRMMTEuMiAxMmw2LjMtNS40djEwLjh6Ii8%2BPC9zdmc%2B" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio" />
+</p>
+
+---
+
+## Featured Projects
+
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[Sampark](https://github.com/divyanshudata/Sampark_app)** | Offline device-to-device messaging Android app using Bluetooth and Wi-Fi Direct mesh networking for emergency and low-connectivity areas. Built during **HackXSprint Hackathon** (Open Innovation). | Kotlin · Android · Mesh Networking · Material 3 · Firebase | [Repo](https://github.com/divyanshudata/Sampark_app) · [App Build](https://appdistribution.firebase.dev/i/e75d0d11558d8c6a) |
+| **[VIBE.EXE Pass](https://github.com/divyanshudata/vibe-exe-pass)** | Freshers pass management system for the CSE department that generates personalized QR-code passes with QR scanning and email delivery support. | Next.js · React · TypeScript · Supabase · Tailwind CSS | [Repo](https://github.com/divyanshudata/vibe-exe-pass) · [Live](https://vibe-exe-pass.vercel.app) |
+| **[Smart AI Traffic Management](https://github.com/divyanshudata/Traffic-management-model)** | Intelligent traffic simulation built with **SUMO** to monitor intersection vehicle density and dynamically manage traffic signals to reduce wait times and emissions. | Python · SUMO · TraCI API | [Repo](https://github.com/divyanshudata/Traffic-management-model) |
+| **[Developer Portfolio](https://github.com/divyanshudata/Portfolio)** | Personal portfolio website showcasing education, skills, achievements, projects, and resume. | HTML · CSS · JavaScript | [Repo](https://github.com/divyanshudata/Portfolio) |
+
+---
+
+## Achievements
+
+- **Smart India Hackathon (Internal Round)** — Qualified *(September 2025)*
+- **Google Cloud Study Jams** — Completed *(October 2025)*
+- **Hack-X-Sprint Hackathon** — Selected among the **Top 15 Teams** *(January 2026)*
+
+---
+
+## Current Learning
+
+- Deepening **Android Development** architecture and offline-first mobile workflows
+- Strengthening **Software Engineering** fundamentals, data structures, and clean code practices
+- Building applied **Machine Learning, AI, and NLP** projects with Python and the Gemini API
+- Exploring **IoT** integrations and real-world sensing/automation systems
+
+---
+
+## GitHub Statistics
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=35CE8D&center=true&vCenter=true&width=435&lines=Android+Developer+%F0%9F%93%B1;Software+Engineer+%F0%9F%92%BB;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
+  <p>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+      <img src="./assets/stats-dark.svg" alt="Divyanshu Verma's GitHub Stats" width="495" />
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg" />
+      <img src="./assets/top-langs-dark.svg" alt="Most Used Languages" width="350" />
+    </picture>
+  </p>
+  <p>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/streak-light.svg" />
+      <img src="./assets/streak-dark.svg" alt="GitHub Contribution Streak" width="680" />
+    </picture>
+  </p>
 </div>
 
-<h3 align="left">👩‍💻 About Me</h3>
+---
 
-<p align="left">Hi 👋, I’m Divyanshu verma, a Computer Science Engineering student 🎓 with a strong interest in Android Development 📱 and Software Development 💻. I enjoy exploring how software and modern technologies can be used to solve real-world problems 🌍 and create meaningful digital solutions.<br><br>I’m highly curious about learning new technologies 🚀, frameworks, and development tools. While my main focus is on building Android applications, I’m also interested in understanding the complete software development lifecycle 🔁 — from idea 💡 and design 🎨 to development 🛠️, testing 🧪, and deployment 🚢.<br><br>I strongly believe in learning by doing 📚➡️💻, which is why I spend most of my time working on practical, real-world projects 🔧. Building projects helps me sharpen my problem-solving skills 🧠, write clean and efficient code ✨, and understand how scalable and maintainable software is developed 🏗️.<br><br>Currently, I’m improving my skills in Android development 📱, software engineering concepts 🧩, while also exploring new and emerging technologies 🌱. I’m always eager to learn, collaborate, and grow 🤝 as a developer.</p>
-
-<h3 align="left">🛠 Language and tools</h3>
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" alt="kotlin logo" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo" />
-</div>
-
-<h3 align="left">🏆 Achievements</h3>
-
-<p align="left">🥇 Qualified Smart India Hackathon (Internal Round) – September 2025<br>☁️ Completed Google Cloud Study Jams – October 2025<br>🥇 Selected in Top 15 Teams at Hack-X-Sprint Hackathon - January2026</p>
-
-## 🔥 My Stats
-
-<div align="centre">
-    <img src="https://github-readme-stats.vercel.app/api?username=divyanshudata"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshudata"/>
-
-</div>
-
-<br/>
+## Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=divyanshudata&theme=tokyonight&hide_border=true" width="100%" alt="Activity Graph" />
+  <p>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+      <img src="./assets/activity-dark.svg" alt="Contribution Activity (Last 12 Months)" width="840" />
+    </picture>
+  </p>
+  <p>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/divyanshudata/divyanshudata/output/pacman-contribution-graph-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/divyanshudata/divyanshudata/output/pacman-contribution-graph.svg" />
+      <img src="https://raw.githubusercontent.com/divyanshudata/divyanshudata/output/pacman-contribution-graph-dark.svg" alt="Pac-Man Contribution Graph" width="100%" />
+    </picture>
+  </p>
 </div>
 
-<br/>
+---
+
+## Connect With Me
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/divyanshudata/divyanshudata/output/pacman-contribution-graph-dark.svg" alt="Pacman Contribution Graph" />
-</div>
-
-<h3 align="left">🤝 Connect With Me</h3>
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/divyanshu-verma-2a0706322/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=plastic" height="30" alt="linkedin logo" />
+  <a href="https://www.linkedin.com/in/divyanshu-verma-2a0706322/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="LinkedIn" height="28" />
   </a>
-  <a href="https://x.com/DivyanshuV29978?t=HF7MsZjtJy4-8I6IB7XBAg&s=08" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=plastic" height="30" alt="twitter logo" />
+  <a href="https://x.com/DivyanshuV29978">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" height="28" />
   </a>
-  <a href="https://www.instagram.com/verma_divyanshu_045/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=plastic" height="30" alt="instagram logo" />
+  <a href="mailto:vdivyanshu448@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="28" />
   </a>
-  <a href="https://www.facebook.com/share/1DWWv1ehq6/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=plastic" height="30" alt="facebook logo" />
+  <a href="https://t.me/Dverma001">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" height="28" />
   </a>
-  <a href="https://wa.me/qr/XH4UKUGRLJ2ZG1" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=plastic" height="30" alt="whatsapp logo" />
+  <a href="https://wa.me/qr/XH4UKUGRLJ2ZG1">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" height="28" />
   </a>
-  <a href="https://t.me/Dverma001" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=plastic" height="30" alt="telegram logo" />
+  <a href="https://www.instagram.com/verma_divyanshu_045/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" height="28" />
+  </a>
+  <a href="https://www.facebook.com/share/1DWWv1ehq6/">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" height="28" />
   </a>
 </div>
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=divyanshudata.divyanshudata&left_text=%F0%9F%91%80%20Profile%20Visitors" />
-</div>
+<p align="center">
+  <sub>Stats &amp; contribution graphs are automatically generated via GitHub Actions — zero reliance on paused third-party stat servers.</sub>
+</p>

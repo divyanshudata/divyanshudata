@@ -1,0 +1,22 @@
+<svg width="350" height="200" viewBox="0 0 350 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top Languages by Bytes">
+  <defs>
+    <clipPath id="bar-clip-dark">
+      <rect x="24" y="58" width="302" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <style>
+    .title { font: 600 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #58a6ff; }
+    .sub { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+    .lang { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .pct { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+  </style>
+  <rect x="0.5" y="0.5" width="349" height="199" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="24" y="34" class="title">Most Used Languages</text>
+  <text x="326" y="34" class="sub" text-anchor="end">By code bytes</text>
+  <line x1="24" y1="45" x2="326" y2="45" stroke="#30363d" stroke-width="1"/>
+  <rect x="24" y="58" width="302" height="10" rx="5" fill="#21262d"/>
+  <g clip-path="url(#bar-clip-dark)">
+    <rect x="24.00" y="58" width="141.84" height="10" fill="#3178c6"/><rect x="165.84" y="58" width="55.54" height="10" fill="#A97BFF"/><rect x="221.38" y="58" width="44.70" height="10" fill="#e34c26"/><rect x="266.08" y="58" width="24.14" height="10" fill="#3572A5"/><rect x="290.22" y="58" width="22.90" height="10" fill="#563d7c"/><rect x="313.12" y="58" width="9.09" height="10" fill="#f1e05a"/><rect x="322.21" y="58" width="3.79" height="10" fill="#f34b7d"/>
+  </g>
+  <g transform="translate(24, 96)"><circle cx="5" cy="-4" r="5" fill="#3178c6"/><text x="15" y="0" class="lang">TypeScript</text><text x="142" y="0" class="pct" text-anchor="end">47.0%</text></g><g transform="translate(182, 96)"><circle cx="5" cy="-4" r="5" fill="#A97BFF"/><text x="15" y="0" class="lang">Kotlin</text><text x="142" y="0" class="pct" text-anchor="end">18.4%</text></g><g transform="translate(24, 120)"><circle cx="5" cy="-4" r="5" fill="#e34c26"/><text x="15" y="0" class="lang">HTML</text><text x="142" y="0" class="pct" text-anchor="end">14.8%</text></g><g transform="translate(182, 120)"><circle cx="5" cy="-4" r="5" fill="#3572A5"/><text x="15" y="0" class="lang">Python</text><text x="142" y="0" class="pct" text-anchor="end">8.0%</text></g><g transform="translate(24, 144)"><circle cx="5" cy="-4" r="5" fill="#563d7c"/><text x="15" y="0" class="lang">CSS</text><text x="142" y="0" class="pct" text-anchor="end">7.6%</text></g><g transform="translate(182, 144)"><circle cx="5" cy="-4" r="5" fill="#f1e05a"/><text x="15" y="0" class="lang">JavaScript</text><text x="142" y="0" class="pct" text-anchor="end">3.0%</text></g><g transform="translate(24, 168)"><circle cx="5" cy="-4" r="5" fill="#f34b7d"/><text x="15" y="0" class="lang">C++</text><text x="142" y="0" class="pct" text-anchor="end">1.3%</text></g>
+</svg>

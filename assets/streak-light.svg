@@ -1,0 +1,32 @@
+<svg width="680" height="175" viewBox="0 0 680 175" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Contribution Streak">
+  <style>
+    .num { font: 700 32px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .num-mid { font: 700 28px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .lbl { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .lbl-mid { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0969da; }
+    .date { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #59636e; }
+    .unit { font: 500 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #59636e; }
+  </style>
+  <rect x="0.5" y="0.5" width="679" height="174" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+
+  <!-- Left: Total Contributions -->
+  <text x="113" y="76" class="num" text-anchor="middle">73</text>
+  <text x="113" y="106" class="lbl" text-anchor="middle">Total Contributions</text>
+  <text x="113" y="128" class="date" text-anchor="middle">Sep 29, 2025 – Present</text>
+
+  <line x1="226" y1="28" x2="226" y2="147" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Center: Current Streak -->
+  <circle cx="340" cy="68" r="38" stroke="#0969da" stroke-width="4.5" fill="none"/>
+  <text x="340" y="73" class="num-mid" text-anchor="middle">0</text>
+  <text x="340" y="89" class="unit" text-anchor="middle">days</text>
+  <text x="340" y="130" class="lbl-mid" text-anchor="middle">Current Streak</text>
+  <text x="340" y="150" class="date" text-anchor="middle">Dec 30</text>
+
+  <line x1="454" y1="28" x2="454" y2="147" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Right: Longest Streak -->
+  <text x="567" y="76" class="num" text-anchor="middle">3</text>
+  <text x="567" y="106" class="lbl" text-anchor="middle">Longest Streak</text>
+  <text x="567" y="128" class="date" text-anchor="middle">Jan 22 – Jan 24, 2026</text>
+</svg>

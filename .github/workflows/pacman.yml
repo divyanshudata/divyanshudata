@@ -8,20 +8,30 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: pacman-contribution-graph
+  cancel-in-progress: true
+
 jobs:
   generate:
+    name: Build and publish Pac-Man SVG
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
-      - name: Generate pacman graph
-        uses: abozanona/pacman-contribution-graph@main
+      - name: Generate Pac-Man contribution graph
+        uses: abozanona/pacman-contribution-graph@v5.3.2
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          games: pacman
+          player_style: opportunistic
 
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3
+      - name: Publish SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v5.1.0
         with:
           target_branch: output
           build_dir: dist
+          commit_message: "chore: update pacman contribution graph"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
