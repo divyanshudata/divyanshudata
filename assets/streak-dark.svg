@@ -21,7 +21,7 @@
   <text x="340" y="73" class="num-mid" text-anchor="middle">0</text>
   <text x="340" y="89" class="unit" text-anchor="middle">days</text>
   <text x="340" y="130" class="lbl-mid" text-anchor="middle">Current Streak</text>
-  <text x="340" y="150" class="date" text-anchor="middle">Jan 1</text>
+  <text x="340" y="150" class="date" text-anchor="middle">Jan 2</text>
 
   <line x1="454" y1="28" x2="454" y2="147" stroke="#30363d" stroke-width="1"/>
 
